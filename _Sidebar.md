@@ -21,5 +21,6 @@
 
 ### Misc
 
+* [[Cookbook]]
 * [[Schema Specification]]
 * [[Troubleshooting]]
