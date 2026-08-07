@@ -15,9 +15,9 @@
 
 #### Custom Controllers
 
-* [[Lua]]
-* [[C]]
-* [[Wasm]]
+* [Lua](DeveloperGuide-LuaControllers)
+* [C](DeveloperGuide-CControllers)
+* [Wasm](DeveloperGuide-WasmControllers)
 
 ### Misc
 
