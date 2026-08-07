@@ -19,6 +19,14 @@
 * [C](DeveloperGuide-CControllers)
 * [Wasm](DeveloperGuide-WasmControllers)
 
+### Migrating
+
+* [Dotbot](Migrating-Dotbot)
+* [Home Manager](Migrating-Home-Manager)
+* [GNU Stow](Migrating-GNUStow)
+* [Ansible](Migrating-Ansible)
+* [Shell](Migrating-Shell)
+
 ### Misc
 
 * [[Cookbook]]
