@@ -4,12 +4,12 @@
 
 ### Built-in Resources
 
-* [[Archives]]
-* [[Directories]]
-* [[Packages]]
-* [[Repositories]]
-* [[Symlinks]]
-* [[Templates]]
+* [Archives](BuiltinResources-Archives)
+* [Directories](BuiltinResources-Directories)
+* [Packages](BuiltinResources-Packages)
+* [Repositories](BuiltinResources-Repositories)
+* [Symlinks](BuiltinResources-Symlinks)
+* [Templates](BuiltinResources-Templates)
 
 ### Developer Guide
 
