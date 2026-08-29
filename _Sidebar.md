@@ -13,6 +13,8 @@
 
 ### Developer Guide
 
+* [Building](Building)
+
 #### Custom Controllers
 
 * [Lua](DeveloperGuide-LuaControllers)
