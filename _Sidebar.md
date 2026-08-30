@@ -14,6 +14,7 @@
 ### Developer Guide
 
 * [Building](Building)
+* [Developer Guide](DeveloperGuide)
 
 #### Custom Controllers
 
